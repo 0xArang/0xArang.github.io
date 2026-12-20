@@ -203,7 +203,7 @@ ls -l /etc/alternatives/sudo
 
 `/usr/bin/sudo`는 심볼릭 링크로 `/etc/alternatives/sudo` → `/usr/lib/cargo/bin/sudo`를 가리킨다.
 
-![U-23 점검 결과](/assets/kisa-ubuntu-U-23.png)
+
 
 ![sudo 링크 확인](/assets/kisa-ubuntu-U-23-sudo.png)
 _`/usr/bin/sudo`가 가리키는 곳 확인_
