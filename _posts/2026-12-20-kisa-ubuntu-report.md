@@ -3,7 +3,7 @@ title: Unix 서버 취약점 진단 보고서 — web-01 (Ubuntu 26.04.1 LTS)
 date: 2026-12-20 15:00:00 +0900
 categories: [공격 시나리오, SSH root 접속]
 tags: [kisa, 취약점진단, 인프라진단, ubuntu, ssh, pam, suid]
-pin: fales
+pin: true
 ---
 
 공고에 적힌 "서버 취약점 진단"이 실제로 무엇을 보고 어떻게 판단하는 일인지 직접 해 보고 싶었다.
