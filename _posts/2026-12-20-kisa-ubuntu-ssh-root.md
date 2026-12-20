@@ -3,7 +3,7 @@ title: KISA 가이드로 우분투 서버 직접 진단하기
 date: 2026-12-20 20:00:00 +0900
 categories: [공격 시나리오, SSH root 접속]
 tags: [kisa, 취약점진단, 인프라진단, ubuntu, ssh, pam, suid]
-pin: true
+pin: false
 ---
 
 ## 1. 목표
